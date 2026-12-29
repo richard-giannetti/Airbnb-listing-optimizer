@@ -1,0 +1,157 @@
+{
+ "skill_version": "2026-12-29",
+ "rules": {
+  "title_limit": {
+   "value": 50,
+   "min": 20,
+   "max": 100,
+   "label": "Titles should be under this many characters",
+   "source": "https://www.airbnb.com/resources/hosting-homes/a/guidelines-for-writing-your-listing-title-533",
+   "checked": "2026-12-29"
+  },
+  "photo_min_width": {
+   "value": 1024,
+   "min": 600,
+   "max": 5000,
+   "label": "Smallest photo, long side in pixels",
+   "source": "https://www.airbnb.com/help/article/477",
+   "checked": "2026-12-29"
+  },
+  "photo_min_height": {
+   "value": 683,
+   "min": 400,
+   "max": 4000,
+   "label": "Smallest photo, short side in pixels",
+   "source": "https://www.airbnb.com/help/article/477",
+   "checked": "2026-12-29"
+  },
+  "photo_first": {
+   "value": 5,
+   "min": 1,
+   "max": 10,
+   "label": "Photos shown at the top of a listing",
+   "source": "https://www.airbnb.com/help/article/477",
+   "checked": "2026-12-29"
+  },
+  "host_fee_pct": {
+   "value": 15.5,
+   "min": 0,
+   "max": 30,
+   "label": "Host fee for most homes, %",
+   "source": "https://www.airbnb.com/help/article/1857",
+   "checked": "2026-12-29"
+  },
+  "host_fee_brazil_mexico_pct": {
+   "value": 16,
+   "min": 0,
+   "max": 30,
+   "label": "Host fee in Brazil and Mexico, %",
+   "source": "https://www.airbnb.com/help/article/1857",
+   "checked": "2026-12-29"
+  },
+  "superhost_rating": {
+   "value": 4.8,
+   "min": 4,
+   "max": 5,
+   "label": "Superhost: overall rating",
+   "source": "https://www.airbnb.com/help/article/829",
+   "checked": "2026-12-29"
+  },
+  "superhost_response_pct": {
+   "value": 90,
+   "min": 50,
+   "max": 100,
+   "label": "Superhost: messages answered within 24 hours, %",
+   "source": "https://www.airbnb.com/help/article/829",
+   "checked": "2026-12-29"
+  },
+  "superhost_cancel_pct": {
+   "value": 1,
+   "min": 0,
+   "max": 10,
+   "label": "Superhost: cancellations by the host below, %",
+   "source": "https://www.airbnb.com/help/article/829",
+   "checked": "2026-12-29"
+  },
+  "superhost_stays": {
+   "value": 10,
+   "min": 1,
+   "max": 100,
+   "label": "Superhost: stays in 12 months",
+   "source": "https://www.airbnb.com/help/article/829",
+   "checked": "2026-12-29"
+  },
+  "favorite_min_reviews": {
+   "value": 5,
+   "min": 1,
+   "max": 50,
+   "label": "Guest favorite: reviews needed",
+   "source": "https://www.airbnb.com/help/article/3496",
+   "checked": "2026-12-29"
+  },
+  "new_listing_discount_pct": {
+   "value": 20,
+   "min": 5,
+   "max": 60,
+   "label": "New listing promotion, %",
+   "source": "https://www.airbnb.com/help/article/3421",
+   "checked": "2026-12-29"
+  },
+  "new_listing_reviews": {
+   "value": 3,
+   "min": 1,
+   "max": 20,
+   "label": "New listing promotion ends after this many reviews",
+   "source": "https://www.airbnb.com/help/article/3421",
+   "checked": "2026-12-29"
+  },
+  "new_listing_bookings": {
+   "value": 10,
+   "min": 1,
+   "max": 50,
+   "label": "or this many bookings",
+   "source": "https://www.airbnb.com/help/article/3421",
+   "checked": "2026-12-29"
+  },
+  "review_window_days": {
+   "value": 14,
+   "min": 1,
+   "max": 60,
+   "label": "Days to write a review after check-out",
+   "source": "https://www.airbnb.com/help/article/829",
+   "checked": "2026-12-29"
+  },
+  "moderate_full_refund_days": {
+   "value": 5,
+   "min": 1,
+   "max": 60,
+   "label": "Moderate: full refund until this many days before",
+   "source": "https://www.airbnb.com/help/article/475",
+   "checked": "2026-12-29"
+  },
+  "limited_full_refund_days": {
+   "value": 14,
+   "min": 1,
+   "max": 60,
+   "label": "Limited: full refund until this many days before",
+   "source": "https://www.airbnb.com/help/article/475",
+   "checked": "2026-12-29"
+  },
+  "firm_full_refund_days": {
+   "value": 30,
+   "min": 1,
+   "max": 90,
+   "label": "Firm: full refund until this many days before",
+   "source": "https://www.airbnb.com/help/article/475",
+   "checked": "2026-12-29"
+  },
+  "free_cancellation_hours": {
+   "value": 24,
+   "min": 1,
+   "max": 168,
+   "label": "Free cancellation after booking, hours",
+   "source": "https://www.airbnb.com/help/article/475",
+   "checked": "2026-12-29"
+  }
+ }
+}

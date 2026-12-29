@@ -1,0 +1,316 @@
+{
+ "questions": [
+  {
+   "id": "weak_photos",
+   "area": "Photos",
+   "answer": "number",
+   "ask": "How many photos are too small, dark or blurred?"
+  },
+  {
+   "id": "bedrooms_not_shown",
+   "area": "Photos",
+   "answer": "number",
+   "ask": "How many bedrooms have no clear photo of the whole bed?"
+  },
+  {
+   "id": "rooms_not_shown",
+   "area": "Photos",
+   "answer": "number",
+   "ask": "How many other rooms (kitchen, living room, each bathroom) have no clear photo?"
+  },
+  {
+   "id": "photo-cover",
+   "area": "Photos",
+   "answer": "choice",
+   "ask": "Does the cover show the main reason to book, clearly, even small and cropped?"
+  },
+  {
+   "id": "photo-first-five",
+   "area": "Photos",
+   "answer": "choice",
+   "ask": "Do the first five photos show five different places?"
+  },
+  {
+   "id": "photo-order",
+   "area": "Photos",
+   "answer": "choice",
+   "ask": "Do the photos walk through the home in order, without repeats?"
+  },
+  {
+   "id": "photo-captions",
+   "area": "Photos",
+   "answer": "choice",
+   "ask": "Does every caption add a useful fact?"
+  },
+  {
+   "id": "photo-proof",
+   "area": "Photos",
+   "answer": "choice",
+   "ask": "Can everything the listing promises be seen in the photos?"
+  },
+  {
+   "id": "photo-beats-rivals",
+   "area": "Photos",
+   "answer": "choice",
+   "ask": "Next to comparable homes, does the cover stand out?"
+  },
+  {
+   "id": "price-floor",
+   "area": "Price",
+   "answer": "choice",
+   "ask": "Does the host know the lowest price that makes sense, and is every open date above it?"
+  },
+  {
+   "id": "price-seasons",
+   "area": "Price",
+   "answer": "choice",
+   "ask": "Do prices follow seasons, weekends and holidays?"
+  },
+  {
+   "id": "comparable_homes",
+   "area": "Price",
+   "answer": "number",
+   "ask": "How many comparable homes were compared on the same dates, nights and guests?"
+  },
+  {
+   "id": "comparables_age_days",
+   "area": "Price",
+   "answer": "number",
+   "ask": "How many days ago was that comparison made?"
+  },
+  {
+   "id": "price-justified",
+   "area": "Price",
+   "answer": "choice",
+   "ask": "Is the total explained by what the home offers and its reviews?"
+  },
+  {
+   "id": "unsellable_gaps",
+   "area": "Price",
+   "answer": "number",
+   "ask": "How many free gaps in the coming months are shorter than their minimum stay?"
+  },
+  {
+   "id": "weekly_price_reviews",
+   "area": "Price",
+   "answer": "number",
+   "ask": "How many weekly price reviews in a row has the host logged?"
+  },
+  {
+   "id": "review_count",
+   "area": "Reviews",
+   "answer": "number",
+   "ask": "How many reviews does the listing have? (0 if none)"
+  },
+  {
+   "id": "rating_overall",
+   "area": "Reviews",
+   "answer": "number",
+   "ask": "Overall rating shown on Airbnb"
+  },
+  {
+   "id": "rating_cleanliness",
+   "area": "Reviews",
+   "answer": "number",
+   "ask": "Cleanliness rating"
+  },
+  {
+   "id": "rating_accuracy",
+   "area": "Reviews",
+   "answer": "number",
+   "ask": "Accuracy rating"
+  },
+  {
+   "id": "rating_checkin",
+   "area": "Reviews",
+   "answer": "number",
+   "ask": "Check-in rating"
+  },
+  {
+   "id": "rating_communication",
+   "area": "Reviews",
+   "answer": "number",
+   "ask": "Communication rating"
+  },
+  {
+   "id": "rating_location",
+   "area": "Reviews",
+   "answer": "number",
+   "ask": "Location rating"
+  },
+  {
+   "id": "rating_value",
+   "area": "Reviews",
+   "answer": "number",
+   "ask": "Value rating"
+  },
+  {
+   "id": "review-complaints",
+   "area": "Reviews",
+   "answer": "choice",
+   "ask": "Is everything that guests complained about more than once fixed?"
+  },
+  {
+   "id": "review-replies",
+   "area": "Reviews",
+   "answer": "choice",
+   "ask": "Does every critical review have a calm reply? (na: there are none)"
+  },
+  {
+   "id": "text-summary",
+   "area": "Description",
+   "answer": "choice",
+   "ask": "Could the summary only be about this home?"
+  },
+  {
+   "id": "text-space",
+   "area": "Description",
+   "answer": "choice",
+   "ask": "Is the space described room by room?"
+  },
+  {
+   "id": "empty_phrases",
+   "area": "Description",
+   "answer": "number",
+   "ask": "How many empty phrases are in the text?"
+  },
+  {
+   "id": "text-doubts",
+   "area": "Description",
+   "answer": "choice",
+   "ask": "Are the main guest's biggest doubts answered?"
+  },
+  {
+   "id": "text-area",
+   "area": "Description",
+   "answer": "choice",
+   "ask": "Are the area and journeys given in checked minutes?"
+  },
+  {
+   "id": "text-polish",
+   "area": "Description",
+   "answer": "choice",
+   "ask": "Has a native speaker of the main guest's language read it?"
+  },
+  {
+   "id": "true-numbers",
+   "area": "Accuracy",
+   "answer": "choice",
+   "ask": "Do guests, beds and bathrooms agree everywhere?"
+  },
+  {
+   "id": "true-downsides",
+   "area": "Accuracy",
+   "answer": "choice",
+   "ask": "Are all known downsides said clearly before booking?"
+  },
+  {
+   "id": "true-claims",
+   "area": "Accuracy",
+   "answer": "choice",
+   "ask": "Is every claim confirmed by the host, a photo or a checked source?"
+  },
+  {
+   "id": "detail-amenities",
+   "area": "Amenities and details",
+   "answer": "choice",
+   "ask": "Was the amenities list checked against the home, room by room?"
+  },
+  {
+   "id": "detail-beds",
+   "area": "Amenities and details",
+   "answer": "choice",
+   "ask": "Are beds and bathrooms entered for each room, matching the guest limit?"
+  },
+  {
+   "id": "detail-numbers",
+   "area": "Amenities and details",
+   "answer": "choice",
+   "ask": "Do the key amenities have numbers (speed, size, spaces, dates)?"
+  },
+  {
+   "id": "detail-safety",
+   "area": "Amenities and details",
+   "answer": "choice",
+   "ask": "Is the safety equipment this home needs present, tested and ticked?"
+  },
+  {
+   "id": "detail-guest",
+   "area": "Amenities and details",
+   "answer": "choice",
+   "ask": "Does the home have what its main guest expects?"
+  },
+  {
+   "id": "calendar_months_open",
+   "area": "Booking settings",
+   "answer": "number",
+   "ask": "How many months ahead is the calendar open, not counting forgotten blocks?"
+  },
+  {
+   "id": "book-minimum",
+   "area": "Booking settings",
+   "answer": "choice",
+   "ask": "Does the minimum stay follow demand?"
+  },
+  {
+   "id": "book-policy",
+   "area": "Booking settings",
+   "answer": "choice",
+   "ask": "Was the cancellation policy chosen for this home?"
+  },
+  {
+   "id": "reply_rate_24h",
+   "area": "Booking settings",
+   "answer": "number",
+   "ask": "Percent of messages answered within 24 hours"
+  },
+  {
+   "id": "host_cancellations_12m",
+   "area": "Booking settings",
+   "answer": "number",
+   "ask": "How many bookings did the host cancel in the last 12 months?"
+  },
+  {
+   "id": "title-rules",
+   "area": "Title",
+   "answer": "choice",
+   "ask": "Does the title follow Airbnb's guidance?"
+  },
+  {
+   "id": "title-specific",
+   "area": "Title",
+   "answer": "choice",
+   "ask": "Does the title name a real reason to book?"
+  },
+  {
+   "id": "title-unique",
+   "area": "Title",
+   "answer": "choice",
+   "ask": "Is the title unlike those of comparable homes?"
+  },
+  {
+   "id": "result-favorite",
+   "area": "Proven results",
+   "answer": "choice",
+   "ask": "Does the listing have the Guest favorite badge? (partly: lost it recently)"
+  },
+  {
+   "id": "result-test",
+   "area": "Proven results",
+   "answer": "choice",
+   "ask": "Has a finished test shown that a change worked? (partly: one is running)"
+  },
+  {
+   "id": "result-top",
+   "area": "Proven results",
+   "answer": "choice",
+   "ask": "Does Airbnb show a top 1%, 5% or 10% label?"
+  }
+ ],
+ "blockers": {
+  "false-claim": "A claim that would mislead a guest at the door",
+  "safety": "A safety problem, or an indoor camera",
+  "platform-rule": "Breaks an Airbnb rule, such as outside links or hidden fees",
+  "permit": "The host knows a required permit or number is missing"
+ }
+}

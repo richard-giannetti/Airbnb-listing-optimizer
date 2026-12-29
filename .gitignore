@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.DS_Store
+dist/
+# Your own audits: photos, prices and guest reviews don't belong in a public repo
+listing-audit/
+photo-audit/

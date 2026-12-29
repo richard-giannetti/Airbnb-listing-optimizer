@@ -1,0 +1,12 @@
+name: A rule changed
+description: Something the skill says about Airbnb is out of date.
+labels: [rule-changed]
+body:
+  - type: input
+    id: page
+    attributes: { label: Airbnb page that says so }
+    validations: { required: true }
+  - type: textarea
+    id: what
+    attributes: { label: What it says now }
+    validations: { required: true }

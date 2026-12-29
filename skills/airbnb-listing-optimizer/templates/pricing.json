@@ -1,0 +1,27 @@
+{
+  "currency": "EUR",
+  "base_price": 180,
+  "weekend_price": 210,
+  "weekend_nights": [4, 5],
+  "min_nights": 3,
+  "max_guests": 8,
+  "included_guests": 6,
+  "extra_guest_fee": 15,
+  "cleaning_fee": 90,
+  "host_fee_pct": 15.5,
+  "vat_on_fee_pct": 0,
+  "costs": { "per_stay": 110, "per_night": 18, "per_guest_night": 2 },
+  "min_profit_per_night": 40,
+  "seasons": [
+    { "name": "Summer", "starts": "2027-06-15", "ends": "2027-09-15", "price": 290, "weekend_price": 320, "min_nights": 5 },
+    { "name": "August", "starts": "2027-08-01", "ends": "2027-08-31", "price": 360, "min_nights": 7 }
+  ],
+  "gap": { "max_nights": 4, "min_nights": 2, "discount_pct": 10 },
+  "discounts": [
+    { "name": "weekly", "min_nights": 7, "pct": 8 },
+    { "name": "monthly", "min_nights": 28, "pct": 20 },
+    { "name": "early bird", "min_days_ahead": 90, "pct": 5 },
+    { "name": "last minute", "max_days_ahead": 7, "pct": 10 }
+  ],
+  "booked": [["2027-07-03", "2027-07-10"], ["2027-07-13", "2027-07-20"]]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "airbnb-listing-optimizer",
+  "description": "Tools for small holiday-rental hosts",
+  "owner": {
+    "name": "Richard Giannetti"
+  },
+  "plugins": [
+    {
+      "name": "airbnb-listing-optimizer",
+      "source": "./",
+      "description": "Scores an Airbnb listing from 0 to 100 and shows the fastest way up: photos, title, description, amenities, pricing, policies, reviews, messages and search. Keeps its rules current and learns from your results."
+    }
+  ]
+}

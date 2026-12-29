@@ -1,0 +1,215 @@
+{
+ "home": "Casa Limón (made-up example)",
+ "date": "2027-03-14",
+ "guest": "two families sharing",
+ "blockers": [],
+ "paste": {},
+ "photo_order": [],
+ "questions": [],
+ "answers": {
+  "weak_photos": {
+   "answer": 0,
+   "evidence": "All ten photos over 2,000 px, daylight"
+  },
+  "bedrooms_not_shown": {
+   "answer": 0,
+   "evidence": "A photo is listed for every bedroom; check the whole bed shows"
+  },
+  "rooms_not_shown": {
+   "answer": 0,
+   "evidence": "A photo is listed for every other room"
+  },
+  "photo-cover": {
+   "answer": "yes",
+   "evidence": "Terrace, table for 8 and bay; clear at 200 px"
+  },
+  "photo-first-five": {
+   "answer": "yes",
+   "evidence": "Terrace, living room, bedroom 1, kitchen, bedroom 3"
+  },
+  "photo-order": {
+   "answer": "yes",
+   "evidence": "No repeats"
+  },
+  "photo-captions": {
+   "answer": "yes",
+   "evidence": "All ten have a fact"
+  },
+  "photo-proof": {
+   "answer": "partly",
+   "evidence": "Sauna and parking still missing"
+  },
+  "photo-beats-rivals": {
+   "answer": "no",
+   "evidence": "Hard to tell apart from four neighbours"
+  },
+  "price-floor": {
+   "answer": "yes",
+   "evidence": "114 a night for 2 nights, 98 for 7; nothing open is below"
+  },
+  "price-seasons": {
+   "answer": "yes",
+   "evidence": "Summer, August, weekends and base price are set"
+  },
+  "comparable_homes": {
+   "answer": 8,
+   "evidence": "8 comparable homes, same June week, 8 guests"
+  },
+  "comparables_age_days": {
+   "answer": 63,
+   "evidence": "8 comparable homes, same June week, 8 guests"
+  },
+  "price-justified": {
+   "answer": "yes",
+   "evidence": "5.6% above the middle: three bathrooms and a sauna"
+  },
+  "unsellable_gaps": {
+   "answer": 0,
+   "evidence": "No unsellable gaps in the next 90 days"
+  },
+  "weekly_price_reviews": {
+   "answer": 5,
+   "evidence": "Five weekly reviews logged"
+  },
+  "review_count": {
+   "answer": 14,
+   "evidence": "14 reviews"
+  },
+  "rating_overall": {
+   "answer": 4.81,
+   "evidence": "4.81 overall"
+  },
+  "rating_cleanliness": {
+   "answer": 4.9,
+   "evidence": "Shown on the listing"
+  },
+  "rating_accuracy": {
+   "answer": 4.6,
+   "evidence": "Shown on the listing"
+  },
+  "rating_checkin": {
+   "answer": 4.9,
+   "evidence": "Shown on the listing"
+  },
+  "rating_communication": {
+   "answer": 5.0,
+   "evidence": "Shown on the listing"
+  },
+  "rating_location": {
+   "answer": 4.7,
+   "evidence": "Shown on the listing"
+  },
+  "rating_value": {
+   "answer": 4.8,
+   "evidence": "Shown on the listing"
+  },
+  "review-complaints": {
+   "answer": "partly",
+   "evidence": "Speed upstairs is now stated; router ordered"
+  },
+  "review-replies": {
+   "answer": "yes",
+   "evidence": "The one critical review has a reply"
+  },
+  "text-summary": {
+   "answer": "yes",
+   "evidence": "Pool, terrace, two families, car needed, no fence"
+  },
+  "text-space": {
+   "answer": "yes",
+   "evidence": "Room by room"
+  },
+  "empty_phrases": {
+   "answer": 0,
+   "evidence": "None of the listed phrases found"
+  },
+  "text-doubts": {
+   "answer": "yes",
+   "evidence": "Fence, car and shared bathroom answered"
+  },
+  "text-area": {
+   "answer": "partly",
+   "evidence": "Airport and beach yes, supermarket no"
+  },
+  "text-polish": {
+   "answer": "no",
+   "evidence": "Not read by anyone else"
+  },
+  "true-numbers": {
+   "answer": "yes",
+   "evidence": "Numbers in the text match the listing's fields; compare website and messages by hand"
+  },
+  "true-downsides": {
+   "answer": "yes",
+   "evidence": "Every known downside is mentioned"
+  },
+  "true-claims": {
+   "answer": "yes",
+   "evidence": "Wi-Fi measured at 85 and 20 Mbps"
+  },
+  "detail-amenities": {
+   "answer": "yes",
+   "evidence": "Whole list checked on 20 January"
+  },
+  "detail-beds": {
+   "answer": "yes",
+   "evidence": "Beds set for all four rooms"
+  },
+  "detail-numbers": {
+   "answer": "yes",
+   "evidence": "Wi-Fi speeds, pool size, parking for three"
+  },
+  "detail-safety": {
+   "answer": "yes",
+   "evidence": "Two smoke alarms, extinguisher, first-aid kit; tested 20 January. Gas hob: carbon monoxide alarm fitted"
+  },
+  "detail-guest": {
+   "answer": "partly",
+   "evidence": "Long table yes, no cot or high chair"
+  },
+  "calendar_months_open": {
+   "answer": 11,
+   "evidence": "Open for 11 months"
+  },
+  "book-minimum": {
+   "answer": "yes",
+   "evidence": "3, 5 or 7 nights by season"
+  },
+  "book-policy": {
+   "answer": "partly",
+   "evidence": "Firm, never reviewed"
+  },
+  "reply_rate_24h": {
+   "answer": 97,
+   "evidence": "97% within 24 hours"
+  },
+  "host_cancellations_12m": {
+   "answer": 0,
+   "evidence": "None in 12 months"
+  },
+  "title-rules": {
+   "answer": "yes",
+   "evidence": "No problem found by the text check"
+  },
+  "title-specific": {
+   "answer": "yes",
+   "evidence": "Heated pool and table for 8"
+  },
+  "title-unique": {
+   "answer": "partly",
+   "evidence": "One neighbour also names a heated pool"
+  },
+  "result-favorite": {
+   "answer": "no",
+   "evidence": "No badge"
+  },
+  "result-test": {
+   "answer": "partly",
+   "evidence": "Cover test running since 20 February"
+  },
+  "result-top": {
+   "answer": "no",
+   "evidence": "No label"
+  }
+ }
+}

@@ -1,0 +1,290 @@
+{
+ "home": "Casa Limón (made-up example)",
+ "date": "2027-01-10",
+ "guest": "two families sharing",
+ "blockers": [
+  {
+   "type": "false-claim",
+   "evidence": "The text says \"up to 10 guests\". The house sleeps 8.",
+   "fix": "Paste the new summary, which says 8"
+  },
+  {
+   "type": "platform-rule",
+   "evidence": "The summary links to an outside website.",
+   "fix": "Remove the link"
+  }
+ ],
+ "paste": {
+  "Title": "Hillside villa with heated pool, table for 8",
+  "Summary": "A hillside house with a heated pool and a terrace looking down to the bay. Four bedrooms and three bathrooms, so two families can share easily. One long table outside seats all 8. There's a sauna for cooler months, and Wi-Fi measured at 85 Mbps in the living room. You'll need a car: the beach and shops are about 10 minutes' drive. The pool isn't fenced.",
+  "The space": "Bedroom 1 (ground floor): king bed, own shower room.\nBedroom 2 (ground floor): king bed, own shower room.\nBedroom 3 (first floor, 15 steps): two single beds.\nBedroom 4 (first floor): double bed. Shares a bathroom with bedroom 3.\nKitchen: gas hob, oven, dishwasher.\nOutside: 8 x 4 m pool, heated April to October, and a barbecue."
+ },
+ "photo_order": [
+  {
+   "file": "pool.jpg",
+   "room": "Terrace",
+   "caption": "Terrace, table for 8 and the bay beyond"
+  },
+  {
+   "file": "sofa.jpg",
+   "room": "Living room",
+   "caption": "Living room, with doors to the terrace"
+  },
+  {
+   "file": "kitchen.jpg",
+   "room": "Bedroom 1",
+   "caption": "Bedroom 1: king bed, own shower room, ground floor"
+  },
+  {
+   "file": "hob.jpg",
+   "room": "Kitchen",
+   "caption": "Kitchen: gas hob, oven, dishwasher"
+  },
+  {
+   "file": "room3.jpg",
+   "room": "Bedroom 3",
+   "caption": "Bedroom 3: two single beds, first floor"
+  },
+  {
+   "file": "room2.jpg",
+   "room": "Bedroom 2",
+   "caption": "Bedroom 2: king bed, own shower room"
+  },
+  {
+   "file": "room4.jpg",
+   "room": "Bedroom 4",
+   "caption": "Bedroom 4: double bed, first floor"
+  },
+  {
+   "file": "bath1.jpg",
+   "room": "Bathroom 1",
+   "caption": "Bedroom 1's shower room"
+  },
+  {
+   "file": "bath2.jpg",
+   "room": "Bathroom 2",
+   "caption": "Bedroom 2's shower room"
+  },
+  {
+   "file": "bath3.jpg",
+   "room": "Bathroom 3",
+   "caption": "First-floor bathroom with bath, shared by bedrooms 3 and 4"
+  }
+ ],
+ "questions": [
+  "Which smoke and carbon monoxide alarms are installed, and when were they tested?",
+  "How far ahead is your calendar open?",
+  "Does the minimum stay change in quiet months?"
+ ],
+ "answers": {
+  "weak_photos": {
+   "answer": 1,
+   "evidence": "The tray photo is 900 px wide"
+  },
+  "bedrooms_not_shown": {
+   "answer": 3,
+   "evidence": "no photo of Bedroom 2; no photo of Bedroom 3; no photo of Bedroom 4"
+  },
+  "rooms_not_shown": {
+   "answer": 5,
+   "evidence": "no photo of Kitchen; no photo of Living room; no photo of Bathroom 1; no photo of Bathroom 2; no photo of Bathroom 3"
+  },
+  "photo-cover": {
+   "answer": "no",
+   "evidence": "A pool close-up. Four of eight comparable homes also lead with a pool",
+   "fix": "Move the terrace photo (table for 8, bay behind) to first position"
+  },
+  "photo-first-five": {
+   "answer": "no",
+   "evidence": "Only three photos online"
+  },
+  "photo-order": {
+   "answer": "partly",
+   "evidence": "Three photos, one is a decoration shot"
+  },
+  "photo-captions": {
+   "answer": "no",
+   "evidence": "One caption, \"Relax!\""
+  },
+  "photo-proof": {
+   "answer": "no",
+   "evidence": "Sauna, parking and barbecue are not shown"
+  },
+  "photo-beats-rivals": {
+   "answer": "no",
+   "evidence": "Hard to tell apart from four neighbours"
+  },
+  "price-floor": {
+   "answer": "no",
+   "evidence": "Costs never added up",
+   "fix": "Costs come to about 114 a night for 2 nights and 98 for 7: never go below"
+  },
+  "price-seasons": {
+   "answer": "yes",
+   "evidence": "Summer, August, weekends and base price are set"
+  },
+  "comparable_homes": {
+   "answer": 8,
+   "evidence": "8 comparable homes, same June week, 8 guests"
+  },
+  "comparables_age_days": {
+   "answer": 1,
+   "evidence": "8 comparable homes, same June week, 8 guests"
+  },
+  "price-justified": {
+   "answer": "partly",
+   "evidence": "2,206 is 5.6% above the middle: right for the house, high for these photos"
+  },
+  "unsellable_gaps": {
+   "answer": 2,
+   "evidence": "10 to 13 July: 3 free nights behind a 5-night minimum",
+   "fix": "Allow 2-night stays from 10 to 13 July"
+  },
+  "weekly_price_reviews": {
+   "answer": 0,
+   "evidence": "No log"
+  },
+  "review_count": {
+   "answer": 14,
+   "evidence": "14 reviews"
+  },
+  "rating_overall": {
+   "answer": 4.81,
+   "evidence": "4.81 overall"
+  },
+  "rating_cleanliness": {
+   "answer": 4.9,
+   "evidence": "Shown on the listing"
+  },
+  "rating_accuracy": {
+   "answer": 4.6,
+   "evidence": "Shown on the listing"
+  },
+  "rating_checkin": {
+   "answer": 4.9,
+   "evidence": "Shown on the listing"
+  },
+  "rating_communication": {
+   "answer": 5.0,
+   "evidence": "Shown on the listing"
+  },
+  "rating_location": {
+   "answer": 4.7,
+   "evidence": "Shown on the listing"
+  },
+  "rating_value": {
+   "answer": 4.8,
+   "evidence": "Shown on the listing"
+  },
+  "review-complaints": {
+   "answer": "no",
+   "evidence": "Two guests found the Wi-Fi slow upstairs",
+   "fix": "Put a second router on the first floor"
+  },
+  "review-replies": {
+   "answer": "yes",
+   "evidence": "The one critical review has a reply"
+  },
+  "text-summary": {
+   "answer": "no",
+   "evidence": "Could describe any villa"
+  },
+  "text-space": {
+   "answer": "no",
+   "evidence": "Empty"
+  },
+  "empty_phrases": {
+   "answer": 5,
+   "evidence": "hidden gem; nestled; paradise; stunning; unforgettable"
+  },
+  "text-doubts": {
+   "answer": "no",
+   "evidence": "Nothing on fencing, car or who shares a bathroom"
+  },
+  "text-area": {
+   "answer": "no",
+   "evidence": "Empty"
+  },
+  "text-polish": {
+   "answer": "no",
+   "evidence": "Not read by anyone else"
+  },
+  "true-numbers": {
+   "answer": "no",
+   "evidence": "says 'up to 10 guests' but max_guests is 8"
+  },
+  "true-downsides": {
+   "answer": "no",
+   "evidence": "'Car needed' isn't mentioned; surprises cost accuracy stars; 'Pool isn't fenced' isn't mentioned; surprises cost accuracy stars"
+  },
+  "true-claims": {
+   "answer": "no",
+   "evidence": "\"Fast wifi\" contradicts two reviews"
+  },
+  "detail-amenities": {
+   "answer": "no",
+   "evidence": "Sauna, dishwasher, barbecue and air conditioning not ticked",
+   "fix": "Tick sauna, dishwasher, barbecue and air conditioning"
+  },
+  "detail-beds": {
+   "answer": "yes",
+   "evidence": "Beds set for all four rooms"
+  },
+  "detail-numbers": {
+   "answer": "no",
+   "evidence": "No Wi-Fi speed or pool size"
+  },
+  "detail-safety": {
+   "answer": "unknown",
+   "evidence": ""
+  },
+  "detail-guest": {
+   "answer": "partly",
+   "evidence": "Long table yes, no cot or high chair"
+  },
+  "calendar_months_open": {
+   "answer": "unknown",
+   "evidence": ""
+  },
+  "book-minimum": {
+   "answer": "unknown",
+   "evidence": ""
+  },
+  "book-policy": {
+   "answer": "partly",
+   "evidence": "Firm, never reviewed"
+  },
+  "reply_rate_24h": {
+   "answer": 97,
+   "evidence": "97% within 24 hours"
+  },
+  "host_cancellations_12m": {
+   "answer": 0,
+   "evidence": "None in 12 months"
+  },
+  "title-rules": {
+   "answer": "no",
+   "evidence": "no emojis, symbols or repeated punctuation; all capitals: STUNNING; use sentence case; capitals on Villa, Paradise (add real names to proper_names); 'Puerto Claro' already shows in search results; use the space for something else; 'new' already shows on new listings"
+  },
+  "title-specific": {
+   "answer": "no",
+   "evidence": "Only \"villa\""
+  },
+  "title-unique": {
+   "answer": "no",
+   "evidence": "Not compared"
+  },
+  "result-favorite": {
+   "answer": "no",
+   "evidence": "No badge"
+  },
+  "result-test": {
+   "answer": "no",
+   "evidence": "No test yet"
+  },
+  "result-top": {
+   "answer": "no",
+   "evidence": "No label"
+  }
+ }
+}

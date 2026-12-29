@@ -1,0 +1,26 @@
+name: Test result
+description: Share what a change did for your listing. No names, links or prices, please.
+labels: [test-result]
+body:
+  - type: textarea
+    id: result
+    attributes:
+      label: Output of "knowledge.py share"
+      description: Check names, verdicts and rounded percentages. Nothing else is needed.
+      render: json
+    validations:
+      required: true
+  - type: dropdown
+    id: home
+    attributes:
+      label: Type of home
+      options: [Room, Flat, House, Large house or villa, Something unusual]
+    validations:
+      required: true
+  - type: checkboxes
+    id: ok
+    attributes:
+      label: Before you post
+      options:
+        - label: This is my own listing, and everything here can be public.
+          required: true

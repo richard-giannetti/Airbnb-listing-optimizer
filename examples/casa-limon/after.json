@@ -1,0 +1,125 @@
+{
+  "title": "Hillside villa with heated pool, table for 8",
+  "city": "Puerto Claro",
+  "max_guests": 8,
+  "bedrooms": 4,
+  "bathrooms": 3,
+  "sleeping": [
+    {
+      "room": "Bedroom 1",
+      "beds": {
+        "king": 1
+      }
+    },
+    {
+      "room": "Bedroom 2",
+      "beds": {
+        "king": 1
+      }
+    },
+    {
+      "room": "Bedroom 3",
+      "beds": {
+        "single": 2
+      }
+    },
+    {
+      "room": "Bedroom 4",
+      "beds": {
+        "double": 1
+      }
+    }
+  ],
+  "other_rooms": [
+    "Kitchen",
+    "Living room",
+    "Terrace",
+    "Bathroom 1",
+    "Bathroom 2",
+    "Bathroom 3"
+  ],
+  "sections": {
+    "summary": "A hillside house with a heated pool and a terrace looking down to the bay. Four bedrooms and three bathrooms, so two families can share easily. One long table outside seats all 8. There's a sauna for cooler months, and Wi-Fi measured at 85 Mbps in the living room. You'll need a car: the beach and shops are about 10 minutes' drive. The pool isn't fenced.",
+    "space": "Bedroom 1 (ground floor): king bed, own shower room.\nBedroom 2 (ground floor): king bed, own shower room.\nBedroom 3 (first floor, 15 steps): two single beds.\nBedroom 4 (first floor): double bed. Shares a bathroom with bedroom 3.\nKitchen: gas hob, oven, dishwasher.\nOutside: 8 x 4 m pool, heated April to October, and a barbecue.",
+    "guest_access": "The whole house and garden are yours. We live 10 minutes away.",
+    "other_things": "The pool is not fenced, so children need watching. Wi-Fi drops to about 20 Mbps in the first-floor bedrooms.",
+    "getting_around": "Free parking for three cars. The airport is about 1 hour away."
+  },
+  "amenities": [
+    "Pool",
+    "Sauna",
+    "Wifi",
+    "Kitchen",
+    "Free parking",
+    "Dishwasher",
+    "BBQ grill",
+    "Air conditioning"
+  ],
+  "downsides": [
+    {
+      "issue": "Car needed",
+      "mention": [
+        "need a car"
+      ]
+    },
+    {
+      "issue": "Pool isn't fenced",
+      "mention": [
+        "not fenced",
+        "isn't fenced"
+      ]
+    }
+  ],
+  "photos": [
+    {
+      "file": "pool.jpg",
+      "room": "Terrace",
+      "caption": "Terrace, table for 8 and the bay beyond"
+    },
+    {
+      "file": "sofa.jpg",
+      "room": "Living room",
+      "caption": "Living room, with doors to the terrace"
+    },
+    {
+      "file": "kitchen.jpg",
+      "room": "Bedroom 1",
+      "caption": "Bedroom 1: king bed, own shower room, ground floor"
+    },
+    {
+      "file": "hob.jpg",
+      "room": "Kitchen",
+      "caption": "Kitchen: gas hob, oven, dishwasher"
+    },
+    {
+      "file": "room3.jpg",
+      "room": "Bedroom 3",
+      "caption": "Bedroom 3: two single beds, first floor"
+    },
+    {
+      "file": "room2.jpg",
+      "room": "Bedroom 2",
+      "caption": "Bedroom 2: king bed, own shower room"
+    },
+    {
+      "file": "room4.jpg",
+      "room": "Bedroom 4",
+      "caption": "Bedroom 4: double bed, first floor"
+    },
+    {
+      "file": "bath1.jpg",
+      "room": "Bathroom 1",
+      "caption": "Bedroom 1's shower room"
+    },
+    {
+      "file": "bath2.jpg",
+      "room": "Bathroom 2",
+      "caption": "Bedroom 2's shower room"
+    },
+    {
+      "file": "bath3.jpg",
+      "room": "Bathroom 3",
+      "caption": "First-floor bathroom with bath, shared by bedrooms 3 and 4"
+    }
+  ]
+}

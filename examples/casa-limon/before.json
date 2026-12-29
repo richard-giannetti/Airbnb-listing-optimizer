@@ -1,0 +1,27 @@
+{
+  "title": "★ STUNNING Villa Paradise in Puerto Claro!! NEW",
+  "city": "Puerto Claro",
+  "max_guests": 8,
+  "bedrooms": 4,
+  "bathrooms": 3,
+  "sleeping": [
+    { "room": "Bedroom 1", "beds": { "king": 1 } },
+    { "room": "Bedroom 2", "beds": { "king": 1 } },
+    { "room": "Bedroom 3", "beds": { "single": 2 } },
+    { "room": "Bedroom 4", "beds": { "double": 1 } }
+  ],
+  "other_rooms": ["Kitchen", "Living room", "Terrace", "Bathroom 1", "Bathroom 2", "Bathroom 3"],
+  "sections": {
+    "summary": "Nestled in the hills, our stunning villa is a hidden gem for up to 10 guests. Unforgettable views, amazing pool, sauna and fast wifi. Visit www.casalimon.example.com for the best price!"
+  },
+  "amenities": ["Pool", "Wifi", "Kitchen", "Free parking"],
+  "downsides": [
+    { "issue": "Car needed", "mention": ["need a car"] },
+    { "issue": "Pool isn't fenced", "mention": ["not fenced", "isn't fenced"] }
+  ],
+  "photos": [
+    { "file": "kitchen.jpg", "room": "Bedroom 1", "caption": "" },
+    { "file": "tray.jpg", "room": "", "caption": "Relax!" },
+    { "file": "pool.jpg", "room": "Terrace", "caption": "" }
+  ]
+}

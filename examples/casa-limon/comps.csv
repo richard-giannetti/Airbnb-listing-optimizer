@@ -1,0 +1,10 @@
+name,similarity,total,nights,guests,bedrooms,bathrooms,rating,reviews,badge,cancellation,cover_shows,booked_high,booked_ordinary,booked_low,notes
+Home A,3,2050,7,8,4,2,4.86,64,Guest favorite,Firm,Pool,yes,yes,no,
+Home B,3,2240,7,8,4,3,4.91,38,Guest favorite,Firm,Pool,yes,no,no,
+Home C,3,1890,7,8,4,2,4.62,21,,Moderate,Facade,no,no,no,Reviews mention noise
+Home D,2,2480,7,10,5,4,4.94,85,Guest favorite,Firm,Terrace at dusk,yes,yes,yes,
+Home E,2,1760,7,7,3,2,4.75,47,,Moderate,Pool,yes,yes,no,
+Home F,2,2390,7,9,4,3,4.8,12,,Limited,Pool,yes,no,no,
+Home G,3,2130,7,8,4,3,4.7,29,,Firm,Living room,yes,no,no,
+Home H,2,1980,7,6,3,2,4.88,53,Guest favorite,Moderate,Garden,yes,yes,no,
+Home I,1,3900,7,8,4,4,4.97,110,Guest favorite,Firm,Pool and sea,yes,yes,yes,Beachfront

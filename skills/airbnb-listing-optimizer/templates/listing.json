@@ -1,0 +1,29 @@
+{
+  "title": "",
+  "city": "",
+  "proper_names": [],
+  "max_guests": 4,
+  "bedrooms": 2,
+  "bathrooms": 1,
+  "sleeping": [
+    { "room": "Bedroom 1", "beds": { "king": 1 } },
+    { "room": "Bedroom 2", "beds": { "single": 2 } }
+  ],
+  "other_rooms": ["Bathroom", "Kitchen", "Living room"],
+  "sections": {
+    "summary": "",
+    "space": "",
+    "guest_access": "",
+    "house_rules": "",
+    "other_things": "",
+    "neighbourhood": "",
+    "getting_around": ""
+  },
+  "amenities": ["Wifi", "Kitchen"],
+  "downsides": [
+    { "issue": "Third floor without a lift", "mention": ["no lift", "without a lift"] }
+  ],
+  "photos": [
+    { "file": "01.jpg", "room": "Living room", "caption": "" }
+  ]
+}
